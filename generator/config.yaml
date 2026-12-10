@@ -1,0 +1,80 @@
+simulation:
+  seed: 42
+  history_start: "2024-01-01"
+  as_of_date: "2026-12-10" # bookings are generated up to this date; stays may extend into the future
+
+company:
+  packages:
+    full_service: # booking, guest communication and cleaning
+      fee_pct: 0.30 # share of gross booking value
+      includes_cleaning: true
+    booking_only:
+      fee_pct: 0.20
+      includes_cleaning: false
+  # channel commission is paid out of the company's fee
+
+channels:
+  booking: { commission_pct: 0.15, share: 0.60 }
+  airbnb: { commission_pct: 0.15, share: 0.25 }
+  direct: { commission_pct: 0.00, share: 0.15 }
+
+city: Tivat
+
+neighborhoods:
+  # demand/price are multipliers; beach_m is the range for distance to the nearest beach
+  Porto Montenegro:
+    { units: 12, demand: 1.15, price: 1.30, beach_m: [100, 400] }
+  Centar / Pine: { units: 14, demand: 1.05, price: 1.05, beach_m: [50, 500] }
+  Seljanovo: { units: 10, demand: 0.95, price: 0.95, beach_m: [100, 600] }
+  Kalimanj: { units: 8, demand: 0.95, price: 0.95, beach_m: [50, 400] }
+  Donja Lastva: { units: 8, demand: 0.90, price: 0.95, beach_m: [30, 300] }
+  Krašići: { units: 8, demand: 1.00, price: 1.00, beach_m: [50, 500] }
+
+unit_types:
+  # nightly price range in EUR, low to high season
+  studio: { share: 0.35, max_guests: 2, price_low: 35, price_high: 75 }
+  1br: { share: 0.45, max_guests: 4, price_low: 50, price_high: 110 }
+  2br: { share: 0.20, max_guests: 6, price_low: 75, price_high: 160 }
+
+# monthly demand index, Jan-Dec (1.0 = peak)
+seasonality:
+  [0.10, 0.10, 0.15, 0.30, 0.50, 0.75, 1.00, 1.00, 0.70, 0.35, 0.12, 0.20]
+
+guest_countries:
+  # lead_days: avg days booked in advance, nights: avg length of stay, cancel: base cancellation rate
+  RS: { share: 0.25, lead_days: 20, nights: 5, cancel: 0.10 }
+  BA: { share: 0.10, lead_days: 15, nights: 4, cancel: 0.10 }
+  ME: { share: 0.05, lead_days: 7, nights: 3, cancel: 0.08 }
+  DE: { share: 0.15, lead_days: 90, nights: 7, cancel: 0.06 }
+  FR: { share: 0.08, lead_days: 75, nights: 6, cancel: 0.07 }
+  GB: { share: 0.08, lead_days: 80, nights: 6, cancel: 0.07 }
+  PL: { share: 0.08, lead_days: 60, nights: 7, cancel: 0.08 }
+  TR: { share: 0.08, lead_days: 30, nights: 4, cancel: 0.12 }
+  IL: { share: 0.13, lead_days: 40, nights: 5, cancel: 0.15 }
+
+owners:
+  units_per_owner: { 1: 26, 2: 7, 3: 3, 4: 1, 7: 1 } # units -> number of owners (60 units total)
+  same_neighborhood_for_all_units: true
+  same_package_for_all_units: true
+  package_mix: { full_service: 0.70, booking_only: 0.30 }
+  yearly_churn: 0.10
+  owner_block_nights_per_year: 10 # nights owners keep
+  package_switch_rate: 0.15 # share of full-service owners who started on booking-only for personal use
+
+cleaning:
+  cost_per_turnover: { studio: 15, 1br: 20, 2br: 28 }
+  extra_cleaning: # mid-stay cleaning, charged to the guest
+    guest_price: 25
+    cost: 15
+    base_probability: 0.03
+    per_night_above_5: 0.03 # added probability per night beyond 5
+
+reviews:
+  probability: 0.55
+
+data_quality:
+  # rates of intentionally injected issues in the raw events
+  duplicate_events: 0.02
+  late_events: 0.03
+  bad_date_format: 0.01
+  null_country: 0.02
