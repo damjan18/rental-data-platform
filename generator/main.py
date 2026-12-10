@@ -2,7 +2,8 @@ import argparse
 import csv
 import json
 import random
-from collections import Counter
+import shutil
+from collections import Counter, defaultdict
 from pathlib import Path
 
 from generator.bookings import bookings_to_events, generate_bookings, generate_owner_blocks
@@ -13,6 +14,7 @@ from generator.dimensions import (
     generate_owners,
     generate_units,
 )
+from generator.quality import inject_quality_issues
 
 
 def write_csv(rows, path):
@@ -28,6 +30,17 @@ def write_jsonl(rows, path):
     with open(path, "w", encoding="utf-8") as f:
         for row in rows:
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
+
+
+def write_partitioned_events(delivered, root):
+    if root.exists():
+        shutil.rmtree(root)   # a rerun replaces old files instead of adding to them
+    by_day = defaultdict(list)
+    for received, event in delivered:
+        by_day[received].append(event)
+    for day, rows in by_day.items():
+        write_jsonl(rows, root / f"received_date={day.isoformat()}" / "events.jsonl")
+    return len(by_day)
 
 
 def print_summary(bookings, events):
@@ -55,15 +68,17 @@ def main():
     blocks = generate_owner_blocks(cfg, units, rng)
     bookings = generate_bookings(cfg, units, blocks, rng)
     events = bookings_to_events(cfg, bookings, rng)
+    delivered = inject_quality_issues(cfg, events, rng)
 
     write_csv(owners, out / "owners.csv")
     write_csv(units, out / "units.csv")
     write_csv(contracts, out / "contracts.csv")
     write_csv(blocks, out / "owner_blocks.csv")
-    write_jsonl(events, out / "booking_events.jsonl")
+    partitions = write_partitioned_events(delivered, out / "booking_events")
 
     print(f"owners: {len(owners)}, units: {len(units)}, contracts: {len(contracts)}, owner blocks: {len(blocks)}")
     print_summary(bookings, events)
+    print(f"delivered events: {len(delivered)} in {partitions} daily files")
 
 
 if __name__ == "__main__":
