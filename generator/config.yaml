@@ -61,6 +61,19 @@ owners:
   owner_block_nights_per_year: 10 # nights owners keep
   package_switch_rate: 0.15 # share of full-service owners who started on booking-only for personal use
 
+bookings:
+  intensity: 0.9 # chance a stay starts on a free day at peak demand
+  future_horizon_days: 365
+  weekend_uplift: 0.10 # Fri/Sat night price increase
+  non_refundable_share: 0.25
+  non_refundable_discount: 0.10
+  modification_rate: 0.05
+  no_show_rate: 0.01
+  repeat_guest_rate: 0.08
+  repeat_guest_direct_share: 0.50 # returning guests often book directly
+
+tourist_tax_per_person_night: 1.0
+
 cleaning:
   cost_per_turnover: { studio: 15, 1br: 20, 2br: 28 }
   extra_cleaning: # mid-stay cleaning, charged to the guest

@@ -1,8 +1,11 @@
 import argparse
 import csv
+import json
 import random
+from collections import Counter
 from pathlib import Path
 
+from generator.bookings import bookings_to_events, generate_bookings, generate_owner_blocks
 from generator.config import load_config
 from generator.dimensions import (
     assign_neighborhoods,
@@ -20,6 +23,22 @@ def write_csv(rows, path):
         writer.writerows(rows)
 
 
+def write_jsonl(rows, path):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        for row in rows:
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+
+
+def print_summary(bookings, events):
+    cancelled = sum(1 for b in bookings if "cancelled_on" in b)
+    nights = [(b["check_out"] - b["check_in"]).days for b in bookings]
+    print(f"bookings: {len(bookings)}, events: {len(events)}")
+    print(f"cancelled: {cancelled / len(bookings):.1%}, avg nights: {sum(nights) / len(nights):.1f}")
+    print("events by type:", dict(Counter(e["event_type"] for e in events)))
+    print("bookings by channel:", dict(Counter(b["channel"] for b in bookings)))
+
+
 def main():
     parser = argparse.ArgumentParser(description="Generate synthetic rental data")
     parser.add_argument("--out", default="data/raw", help="output directory")
@@ -33,11 +52,18 @@ def main():
     assign_neighborhoods(cfg, owners, rng)
     units = generate_units(cfg, owners, rng)
     contracts = generate_contracts(cfg, owners, units, rng)
+    blocks = generate_owner_blocks(cfg, units, rng)
+    bookings = generate_bookings(cfg, units, blocks, rng)
+    events = bookings_to_events(cfg, bookings, rng)
 
     write_csv(owners, out / "owners.csv")
     write_csv(units, out / "units.csv")
     write_csv(contracts, out / "contracts.csv")
-    print(f"owners: {len(owners)}, units: {len(units)}, contracts: {len(contracts)}")
+    write_csv(blocks, out / "owner_blocks.csv")
+    write_jsonl(events, out / "booking_events.jsonl")
+
+    print(f"owners: {len(owners)}, units: {len(units)}, contracts: {len(contracts)}, owner blocks: {len(blocks)}")
+    print_summary(bookings, events)
 
 
 if __name__ == "__main__":
