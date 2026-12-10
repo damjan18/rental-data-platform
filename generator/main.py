@@ -14,6 +14,12 @@ from generator.dimensions import (
     generate_owners,
     generate_units,
 )
+from generator.operations import (
+    completed_stays,
+    generate_cleanings,
+    generate_maintenance,
+    generate_reviews,
+)
 from generator.quality import inject_quality_issues
 
 
@@ -70,15 +76,25 @@ def main():
     events = bookings_to_events(cfg, bookings, rng)
     delivered = inject_quality_issues(cfg, events, rng)
 
+    stays = completed_stays(cfg, bookings)
+    cleanings = generate_cleanings(cfg, stays, units, contracts, rng)
+    tickets = generate_maintenance(cfg, stays, rng)
+    reviews = generate_reviews(cfg, stays, units, cleanings, tickets, rng)
+
     write_csv(owners, out / "owners.csv")
     write_csv(units, out / "units.csv")
     write_csv(contracts, out / "contracts.csv")
     write_csv(blocks, out / "owner_blocks.csv")
+    write_csv(cleanings, out / "cleanings.csv")
+    write_csv(tickets, out / "maintenance_tickets.csv")
+    write_csv(reviews, out / "reviews.csv")
     partitions = write_partitioned_events(delivered, out / "booking_events")
 
     print(f"owners: {len(owners)}, units: {len(units)}, contracts: {len(contracts)}, owner blocks: {len(blocks)}")
     print_summary(bookings, events)
     print(f"delivered events: {len(delivered)} in {partitions} daily files")
+    extra = sum(1 for c in cleanings if c["cleaning_type"] == "extra")
+    print(f"cleanings: {len(cleanings)} ({extra} extra), tickets: {len(tickets)}, reviews: {len(reviews)}")
 
 
 if __name__ == "__main__":

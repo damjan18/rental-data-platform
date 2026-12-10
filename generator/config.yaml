@@ -75,15 +75,29 @@ bookings:
 tourist_tax_per_person_night: 1.0
 
 cleaning:
+  cleaners: 3
   cost_per_turnover: { studio: 15, 1br: 20, 2br: 28 }
-  extra_cleaning: # mid-stay cleaning, charged to the guest
+  minutes_per_turnover: { studio: 60, 1br: 90, 2br: 120 }
+  rush_threshold: 3 # cleanings per cleaner per day before they start rushing
+  rush_factor: 0.75 # share of normal time spent on a rushed cleaning
+  extra_cleaning:
     guest_price: 25
     cost: 15
     base_probability: 0.03
-    per_night_above_5: 0.03 # added probability per night beyond 5
+    per_night_above_5: 0.03
+
+maintenance:
+  issue_rate_per_stay: 0.04
+  summer_multiplier: 2 # Jun-Sep, mostly air conditioning
+  categories:
+    air_conditioning: { share: 0.35, cost: [40, 250] }
+    plumbing: { share: 0.25, cost: [30, 200] }
+    wifi: { share: 0.15, cost: [0, 60] }
+    appliance: { share: 0.15, cost: [50, 400] }
+    electrical: { share: 0.10, cost: [30, 150] }
 
 reviews:
-  probability: 0.55
+  probability: 0.55 # only Booking and Airbnb guests leave reviews
 
 data_quality:
   # rates of intentionally injected issues in the raw events
