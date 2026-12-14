@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: kpi_monthly_unit
+    description: Monthly occupancy, ADR, RevPAR and money flow per unit (past nights only).
+    columns:
+      - name: unit_id
+        data_tests: [not_null]
+      - name: month
+        data_tests: [not_null]
+
+  - name: owner_statements
+    description: Monthly statement per owner - gross revenue, management fee, maintenance and payout.
+    columns:
+      - name: owner_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_owners')
+                field: owner_id
+
+  - name: channel_margin_monthly
+    description: Company margin per sales channel after channel commission.
+    columns:
+      - name: channel
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [booking, airbnb, direct]

@@ -8,6 +8,11 @@ macro-paths: ["macros"]
 test-paths: ["tests"]
 clean-targets: ["target", "dbt_packages"]
 
+vars:
+  as_of_date: "2026-12-10"
+  calendar_start: "2024-01-01"
+  calendar_end: "2027-12-31"
+
 models:
   rentals:
     staging:
@@ -15,6 +20,11 @@ models:
       +materialized: view
     silver:
       +schema: rentals_silver
+      +materialized: table
+      +table_type: iceberg
+      +s3_data_naming: schema_table_unique
+    gold:
+      +schema: rentals_gold
       +materialized: table
       +table_type: iceberg
       +s3_data_naming: schema_table_unique
