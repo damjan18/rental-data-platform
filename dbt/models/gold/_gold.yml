@@ -28,3 +28,24 @@ models:
           - accepted_values:
               arguments:
                 values: [booking, airbnb, direct]
+
+  - name: booking_pace
+    description: Nights and revenue on the books for the next 12 months vs the same date last year.
+    columns:
+      - name: stay_month
+        data_tests: [unique, not_null]
+
+  - name: cleaning_quality
+    description: Each reviewed stay linked to the last turnover cleaning before arrival.
+    columns:
+      - name: reservation_id
+        data_tests: [unique, not_null]
+
+  - name: orphan_nights
+    description: Gaps of 1-2 unsold nights between two bookings in the same unit.
+
+  - name: extra_cleaning_attach
+    description: Share of full-service stays that ordered a mid-stay cleaning, by length of stay.
+    columns:
+      - name: stay_length
+        data_tests: [unique]
