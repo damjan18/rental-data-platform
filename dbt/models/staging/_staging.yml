@@ -1,0 +1,83 @@
+version: 2
+
+models:
+  - name: stg_owners
+    columns:
+      - name: owner_id
+        data_tests: [unique, not_null]
+
+  - name: stg_units
+    columns:
+      - name: unit_id
+        data_tests: [unique, not_null]
+      - name: owner_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_owners')
+                field: owner_id
+
+  - name: stg_contracts
+    columns:
+      - name: contract_id
+        data_tests: [unique, not_null]
+      - name: unit_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_units')
+                field: unit_id
+      - name: package
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [full_service, booking_only]
+
+  - name: stg_owner_blocks
+    columns:
+      - name: unit_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_units')
+                field: unit_id
+
+  - name: stg_cleanings
+    columns:
+      - name: cleaning_id
+        data_tests: [unique, not_null]
+      - name: cleaning_type
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [turnover, extra]
+      - name: reservation_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('reservations')
+                field: reservation_id
+
+  - name: stg_maintenance_tickets
+    columns:
+      - name: ticket_id
+        data_tests: [unique, not_null]
+      - name: reservation_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('reservations')
+                field: reservation_id
+
+  - name: stg_reviews
+    columns:
+      - name: review_id
+        data_tests: [unique, not_null]
+      - name: reservation_id
+        data_tests:
+          - unique
+          - relationships:
+              arguments:
+                to: ref('reservations')
+                field: reservation_id

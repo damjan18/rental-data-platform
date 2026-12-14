@@ -13,3 +13,8 @@ models:
     staging:
       +schema: rentals_silver
       +materialized: view
+    silver:
+      +schema: rentals_silver
+      +materialized: table
+      +table_type: iceberg
+      +s3_data_naming: schema_table_unique

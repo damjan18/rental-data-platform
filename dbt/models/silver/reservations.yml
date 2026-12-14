@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: reservations
+    description: Current state of each reservation, rebuilt from booking events.
+    columns:
+      - name: reservation_id
+        data_tests: [unique, not_null]
+      - name: unit_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_units')
+                field: unit_id
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [confirmed, cancelled, no_show]
+      - name: booked_at
+        data_tests: [not_null]
+      - name: nights
+        data_tests: [not_null]
