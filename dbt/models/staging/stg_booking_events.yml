@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: stg_booking_events
+    description: One row per booking event, deduplicated, with parsed dates and hashed guest email.
+    columns:
+      - name: event_id
+        data_tests: [unique, not_null]
+      - name: event_type
+        data_tests:
+          - accepted_values:
+              arguments:
+                values:
+                  [
+                    booking_created,
+                    booking_modified,
+                    booking_cancelled,
+                    booking_no_show,
+                  ]
+      - name: channel
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [booking, airbnb, direct]
+      - name: check_in
+        data_tests: [not_null]
+      - name: check_out
+        data_tests: [not_null]
+      - name: reservation_id
+        data_tests: [not_null]

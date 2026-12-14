@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: bronze
+    database: awsdatacatalog
+    schema: rentals_bronze
+    tables:
+      - name: booking_events
+      - name: owners
+      - name: units
+      - name: contracts
+      - name: owner_blocks
+      - name: cleanings
+      - name: maintenance_tickets
+      - name: reviews
