@@ -13,8 +13,8 @@ variable "db_prefix" {
   default = "rentals"
 }
 
-variable "github_repo" {
+variable "github_sub_prefix" {
   type        = string
-  description = "Repository allowed to assume the pipeline role, as owner/name"
-  default     = "damjan18/rental-data-platform"
+  description = "Default OIDC subject prefix of the repository (Settings > Actions > OIDC)"
+  default     = "repo:damjan18@93800820/rental-data-platform@1491510079"
 }
