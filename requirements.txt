@@ -2,3 +2,4 @@ pyyaml
 dbt-core
 dbt-athena
 botocore[crt]
+boto3
