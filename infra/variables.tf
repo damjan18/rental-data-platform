@@ -12,3 +12,9 @@ variable "db_prefix" {
   type    = string
   default = "rentals"
 }
+
+variable "github_repo" {
+  type        = string
+  description = "Repository allowed to assume the pipeline role, as owner/name"
+  default     = "damjan18/rental-data-platform"
+}

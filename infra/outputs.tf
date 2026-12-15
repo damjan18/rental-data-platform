@@ -11,3 +11,7 @@ output "athena_results_bucket" {
 output "athena_workgroup" {
   value = aws_athena_workgroup.main.name
 }
+
+output "pipeline_role_arn" {
+  value = aws_iam_role.pipeline.arn
+}
