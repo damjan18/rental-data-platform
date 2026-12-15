@@ -75,7 +75,7 @@ export default function Page() {
       <div className="mt-6 grid gap-6 md:grid-cols-2">
         <Section
           title="Occupancy by month"
-          note="Share of available nights that were booked. Owner stays excluded."
+          note="Share of available nights that were booked. Owner stays excluded. The last month is month to date."
         >
           <OccupancyChart rows={data.monthly_portfolio} />
         </Section>

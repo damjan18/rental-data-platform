@@ -5,7 +5,7 @@ const eurFormat = new Intl.NumberFormat("en-GB", {
 });
 
 export const eur = (v) => eurFormat.format(v);
-export const eurK = (v) => `€${Math.round(v / 1000)}k`;
+export const eurK = (v) => (v === 0 ? "€0" : `€${Math.round(v / 1000)}k`);
 export const pct = (v, digits = 0) => `${(v * 100).toFixed(digits)}%`;
 
 export const monthLabel = (iso) =>
