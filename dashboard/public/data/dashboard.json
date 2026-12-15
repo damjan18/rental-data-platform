@@ -1,0 +1,771 @@
+{
+  "data_as_of": "2026-12-09",
+  "monthly_portfolio": [
+    {
+      "month": "2024-01-01",
+      "available_nights": 941,
+      "booked_nights": 84,
+      "occupancy": 0.0893,
+      "adr": 53.55,
+      "revpar": 4.78,
+      "room_revenue": 4498.0,
+      "company_net_revenue": 592.63
+    },
+    {
+      "month": "2024-02-01",
+      "available_nights": 1128,
+      "booked_nights": 144,
+      "occupancy": 0.1277,
+      "adr": 62.0,
+      "revpar": 7.91,
+      "room_revenue": 8928.11,
+      "company_net_revenue": 959.24
+    },
+    {
+      "month": "2024-03-01",
+      "available_nights": 1227,
+      "booked_nights": 245,
+      "occupancy": 0.1997,
+      "adr": 69.63,
+      "revpar": 13.9,
+      "room_revenue": 17060.22,
+      "company_net_revenue": 1641.2
+    },
+    {
+      "month": "2024-04-01",
+      "available_nights": 1204,
+      "booked_nights": 552,
+      "occupancy": 0.4585,
+      "adr": 74.7,
+      "revpar": 34.25,
+      "room_revenue": 41234.18,
+      "company_net_revenue": 4649.8
+    },
+    {
+      "month": "2024-05-01",
+      "available_nights": 1255,
+      "booked_nights": 833,
+      "occupancy": 0.6637,
+      "adr": 90.35,
+      "revpar": 59.97,
+      "room_revenue": 75259.17,
+      "company_net_revenue": 8375.73
+    },
+    {
+      "month": "2024-06-01",
+      "available_nights": 1262,
+      "booked_nights": 1062,
+      "occupancy": 0.8415,
+      "adr": 108.96,
+      "revpar": 91.7,
+      "room_revenue": 115719.12,
+      "company_net_revenue": 13064.68
+    },
+    {
+      "month": "2024-07-01",
+      "available_nights": 1299,
+      "booked_nights": 1220,
+      "occupancy": 0.9392,
+      "adr": 123.56,
+      "revpar": 116.05,
+      "room_revenue": 150744.13,
+      "company_net_revenue": 16523.52
+    },
+    {
+      "month": "2024-08-01",
+      "available_nights": 1347,
+      "booked_nights": 1271,
+      "occupancy": 0.9436,
+      "adr": 123.35,
+      "revpar": 116.39,
+      "room_revenue": 156779.06,
+      "company_net_revenue": 18289.75
+    },
+    {
+      "month": "2024-09-01",
+      "available_nights": 1297,
+      "booked_nights": 1068,
+      "occupancy": 0.8234,
+      "adr": 102.18,
+      "revpar": 84.14,
+      "room_revenue": 109128.78,
+      "company_net_revenue": 12712.21
+    },
+    {
+      "month": "2024-10-01",
+      "available_nights": 1367,
+      "booked_nights": 760,
+      "occupancy": 0.556,
+      "adr": 82.67,
+      "revpar": 45.96,
+      "room_revenue": 62829.04,
+      "company_net_revenue": 7006.51
+    },
+    {
+      "month": "2024-11-01",
+      "available_nights": 1350,
+      "booked_nights": 195,
+      "occupancy": 0.1444,
+      "adr": 68.88,
+      "revpar": 9.95,
+      "room_revenue": 13430.99,
+      "company_net_revenue": 1430.45
+    },
+    {
+      "month": "2024-12-01",
+      "available_nights": 1395,
+      "booked_nights": 381,
+      "occupancy": 0.2731,
+      "adr": 76.09,
+      "revpar": 20.78,
+      "room_revenue": 28989.12,
+      "company_net_revenue": 3379.19
+    },
+    {
+      "month": "2025-01-01",
+      "available_nights": 1395,
+      "booked_nights": 221,
+      "occupancy": 0.1584,
+      "adr": 71.4,
+      "revpar": 11.31,
+      "room_revenue": 15780.32,
+      "company_net_revenue": 1902.19
+    },
+    {
+      "month": "2025-02-01",
+      "available_nights": 1280,
+      "booked_nights": 165,
+      "occupancy": 0.1289,
+      "adr": 67.8,
+      "revpar": 8.74,
+      "room_revenue": 11186.34,
+      "company_net_revenue": 1310.08
+    },
+    {
+      "month": "2025-03-01",
+      "available_nights": 1426,
+      "booked_nights": 275,
+      "occupancy": 0.1928,
+      "adr": 69.96,
+      "revpar": 13.49,
+      "room_revenue": 19238.36,
+      "company_net_revenue": 2243.72
+    },
+    {
+      "month": "2025-04-01",
+      "available_nights": 1387,
+      "booked_nights": 596,
+      "occupancy": 0.4297,
+      "adr": 75.7,
+      "revpar": 32.53,
+      "room_revenue": 45119.31,
+      "company_net_revenue": 4782.17
+    },
+    {
+      "month": "2025-05-01",
+      "available_nights": 1399,
+      "booked_nights": 933,
+      "occupancy": 0.6669,
+      "adr": 91.32,
+      "revpar": 60.9,
+      "room_revenue": 85200.69,
+      "company_net_revenue": 9945.49
+    },
+    {
+      "month": "2025-06-01",
+      "available_nights": 1367,
+      "booked_nights": 1169,
+      "occupancy": 0.8552,
+      "adr": 105.21,
+      "revpar": 89.97,
+      "room_revenue": 122986.0,
+      "company_net_revenue": 13878.84
+    },
+    {
+      "month": "2025-07-01",
+      "available_nights": 1396,
+      "booked_nights": 1319,
+      "occupancy": 0.9448,
+      "adr": 122.05,
+      "revpar": 115.32,
+      "room_revenue": 160987.26,
+      "company_net_revenue": 19870.33
+    },
+    {
+      "month": "2025-08-01",
+      "available_nights": 1411,
+      "booked_nights": 1336,
+      "occupancy": 0.9468,
+      "adr": 122.33,
+      "revpar": 115.82,
+      "room_revenue": 163427.59,
+      "company_net_revenue": 19292.5
+    },
+    {
+      "month": "2025-09-01",
+      "available_nights": 1330,
+      "booked_nights": 1051,
+      "occupancy": 0.7902,
+      "adr": 103.42,
+      "revpar": 81.72,
+      "room_revenue": 108689.17,
+      "company_net_revenue": 12304.29
+    },
+    {
+      "month": "2025-10-01",
+      "available_nights": 1420,
+      "booked_nights": 715,
+      "occupancy": 0.5035,
+      "adr": 81.37,
+      "revpar": 40.97,
+      "room_revenue": 58180.63,
+      "company_net_revenue": 6384.16
+    },
+    {
+      "month": "2025-11-01",
+      "available_nights": 1410,
+      "booked_nights": 237,
+      "occupancy": 0.1681,
+      "adr": 66.04,
+      "revpar": 11.1,
+      "room_revenue": 15651.47,
+      "company_net_revenue": 1340.24
+    },
+    {
+      "month": "2025-12-01",
+      "available_nights": 1457,
+      "booked_nights": 395,
+      "occupancy": 0.2711,
+      "adr": 72.12,
+      "revpar": 19.55,
+      "room_revenue": 28486.68,
+      "company_net_revenue": 2870.45
+    },
+    {
+      "month": "2026-01-01",
+      "available_nights": 1542,
+      "booked_nights": 195,
+      "occupancy": 0.1265,
+      "adr": 64.13,
+      "revpar": 8.11,
+      "room_revenue": 12505.43,
+      "company_net_revenue": 1289.24
+    },
+    {
+      "month": "2026-02-01",
+      "available_nights": 1400,
+      "booked_nights": 180,
+      "occupancy": 0.1286,
+      "adr": 56.82,
+      "revpar": 7.31,
+      "room_revenue": 10227.26,
+      "company_net_revenue": 1013.32
+    },
+    {
+      "month": "2026-03-01",
+      "available_nights": 1577,
+      "booked_nights": 305,
+      "occupancy": 0.1934,
+      "adr": 67.07,
+      "revpar": 12.97,
+      "room_revenue": 20456.33,
+      "company_net_revenue": 1927.77
+    },
+    {
+      "month": "2026-04-01",
+      "available_nights": 1607,
+      "booked_nights": 675,
+      "occupancy": 0.42,
+      "adr": 76.85,
+      "revpar": 32.28,
+      "room_revenue": 51873.42,
+      "company_net_revenue": 5636.93
+    },
+    {
+      "month": "2026-05-01",
+      "available_nights": 1642,
+      "booked_nights": 1061,
+      "occupancy": 0.6462,
+      "adr": 86.03,
+      "revpar": 55.59,
+      "room_revenue": 91282.28,
+      "company_net_revenue": 10842.27
+    },
+    {
+      "month": "2026-06-01",
+      "available_nights": 1666,
+      "booked_nights": 1425,
+      "occupancy": 0.8553,
+      "adr": 101.27,
+      "revpar": 86.62,
+      "room_revenue": 144309.01,
+      "company_net_revenue": 17655.77
+    },
+    {
+      "month": "2026-07-01",
+      "available_nights": 1819,
+      "booked_nights": 1709,
+      "occupancy": 0.9395,
+      "adr": 115.09,
+      "revpar": 108.13,
+      "room_revenue": 196694.57,
+      "company_net_revenue": 23438.15
+    },
+    {
+      "month": "2026-08-01",
+      "available_nights": 1758,
+      "booked_nights": 1625,
+      "occupancy": 0.9243,
+      "adr": 113.98,
+      "revpar": 105.35,
+      "room_revenue": 185212.14,
+      "company_net_revenue": 21793.55
+    },
+    {
+      "month": "2026-09-01",
+      "available_nights": 1698,
+      "booked_nights": 1355,
+      "occupancy": 0.798,
+      "adr": 99.33,
+      "revpar": 79.26,
+      "room_revenue": 134591.8,
+      "company_net_revenue": 15884.0
+    },
+    {
+      "month": "2026-10-01",
+      "available_nights": 1840,
+      "booked_nights": 965,
+      "occupancy": 0.5245,
+      "adr": 77.46,
+      "revpar": 40.63,
+      "room_revenue": 74752.01,
+      "company_net_revenue": 8153.37
+    },
+    {
+      "month": "2026-11-01",
+      "available_nights": 1800,
+      "booked_nights": 341,
+      "occupancy": 0.1894,
+      "adr": 62.96,
+      "revpar": 11.93,
+      "room_revenue": 21468.05,
+      "company_net_revenue": 2106.98
+    },
+    {
+      "month": "2026-12-01",
+      "available_nights": 540,
+      "booked_nights": 140,
+      "occupancy": 0.2593,
+      "adr": 65.64,
+      "revpar": 17.02,
+      "room_revenue": 9189.33,
+      "company_net_revenue": 828.56
+    }
+  ],
+  "channel_margin_by_year": [
+    {
+      "year": 2024,
+      "channel": "airbnb",
+      "booked_nights": 1870,
+      "room_revenue": 188837.63,
+      "channel_commission": 28325.56,
+      "company_margin": 20326.33,
+      "company_margin_pct": 0.1076
+    },
+    {
+      "year": 2024,
+      "channel": "booking",
+      "booked_nights": 4453,
+      "room_revenue": 451050.55,
+      "channel_commission": 67657.47,
+      "company_margin": 46424.83,
+      "company_margin_pct": 0.1029
+    },
+    {
+      "year": 2024,
+      "channel": "direct",
+      "booked_nights": 1492,
+      "room_revenue": 144711.73,
+      "channel_commission": 0.0,
+      "company_margin": 37131.76,
+      "company_margin_pct": 0.2566
+    },
+    {
+      "year": 2025,
+      "channel": "airbnb",
+      "booked_nights": 1904,
+      "room_revenue": 182703.58,
+      "channel_commission": 27405.5,
+      "company_margin": 19525.59,
+      "company_margin_pct": 0.1069
+    },
+    {
+      "year": 2025,
+      "channel": "booking",
+      "booked_nights": 4873,
+      "room_revenue": 484740.56,
+      "channel_commission": 72710.96,
+      "company_margin": 50654.33,
+      "company_margin_pct": 0.1045
+    },
+    {
+      "year": 2025,
+      "channel": "direct",
+      "booked_nights": 1635,
+      "room_revenue": 167489.69,
+      "channel_commission": 0.0,
+      "company_margin": 43566.54,
+      "company_margin_pct": 0.2601
+    },
+    {
+      "year": 2026,
+      "channel": "airbnb",
+      "booked_nights": 2231,
+      "room_revenue": 207028.56,
+      "channel_commission": 31054.2,
+      "company_margin": 22508.46,
+      "company_margin_pct": 0.1087
+    },
+    {
+      "year": 2026,
+      "channel": "booking",
+      "booked_nights": 5911,
+      "room_revenue": 564704.79,
+      "channel_commission": 84705.63,
+      "company_margin": 60907.68,
+      "company_margin_pct": 0.1079
+    },
+    {
+      "year": 2026,
+      "channel": "direct",
+      "booked_nights": 1834,
+      "room_revenue": 180828.28,
+      "channel_commission": 0.0,
+      "company_margin": 48306.76,
+      "company_margin_pct": 0.2671
+    }
+  ],
+  "neighborhoods_last_12_months": [
+    {
+      "neighborhood": "Porto Montenegro",
+      "units": 12,
+      "occupancy": 0.5507,
+      "adr": 127.86,
+      "revpar": 70.42,
+      "company_net_revenue": 38446.38
+    },
+    {
+      "neighborhood": "Kalimanj",
+      "units": 8,
+      "occupancy": 0.5397,
+      "adr": 95.95,
+      "revpar": 51.79,
+      "company_net_revenue": 15123.58
+    },
+    {
+      "neighborhood": "Donja Lastva",
+      "units": 8,
+      "occupancy": 0.491,
+      "adr": 97.38,
+      "revpar": 47.82,
+      "company_net_revenue": 11191.39
+    },
+    {
+      "neighborhood": "Centar / Pine",
+      "units": 14,
+      "occupancy": 0.5314,
+      "adr": 87.81,
+      "revpar": 46.66,
+      "company_net_revenue": 21594.0
+    },
+    {
+      "neighborhood": "Krašići",
+      "units": 8,
+      "occupancy": 0.5506,
+      "adr": 76.27,
+      "revpar": 42.0,
+      "company_net_revenue": 12223.11
+    },
+    {
+      "neighborhood": "Seljanovo",
+      "units": 10,
+      "occupancy": 0.5,
+      "adr": 77.87,
+      "revpar": 38.94,
+      "company_net_revenue": 11991.45
+    }
+  ],
+  "booking_pace": [
+    {
+      "stay_month": "2026-12-01",
+      "nights_on_books": 300,
+      "nights_on_books_last_year": 220,
+      "revenue_on_books": 19778.52,
+      "revenue_on_books_last_year": 15373.31,
+      "revenue_pace_vs_last_year": 0.287
+    },
+    {
+      "stay_month": "2027-01-01",
+      "nights_on_books": 118,
+      "nights_on_books_last_year": 89,
+      "revenue_on_books": 6290.34,
+      "revenue_on_books_last_year": 5493.58,
+      "revenue_pace_vs_last_year": 0.145
+    },
+    {
+      "stay_month": "2027-02-01",
+      "nights_on_books": 50,
+      "nights_on_books_last_year": 56,
+      "revenue_on_books": 3021.31,
+      "revenue_on_books_last_year": 4198.63,
+      "revenue_pace_vs_last_year": -0.28
+    },
+    {
+      "stay_month": "2027-03-01",
+      "nights_on_books": 68,
+      "nights_on_books_last_year": 72,
+      "revenue_on_books": 3779.94,
+      "revenue_on_books_last_year": 6245.96,
+      "revenue_pace_vs_last_year": -0.395
+    },
+    {
+      "stay_month": "2027-04-01",
+      "nights_on_books": 38,
+      "nights_on_books_last_year": 61,
+      "revenue_on_books": 3670.76,
+      "revenue_on_books_last_year": 5494.54,
+      "revenue_pace_vs_last_year": -0.332
+    },
+    {
+      "stay_month": "2027-05-01",
+      "nights_on_books": 96,
+      "nights_on_books_last_year": 50,
+      "revenue_on_books": 9044.64,
+      "revenue_on_books_last_year": 4050.79,
+      "revenue_pace_vs_last_year": 1.233
+    },
+    {
+      "stay_month": "2027-06-01",
+      "nights_on_books": 106,
+      "nights_on_books_last_year": 66,
+      "revenue_on_books": 11275.09,
+      "revenue_on_books_last_year": 7396.16,
+      "revenue_pace_vs_last_year": 0.524
+    },
+    {
+      "stay_month": "2027-07-01",
+      "nights_on_books": 54,
+      "nights_on_books_last_year": 28,
+      "revenue_on_books": 7476.59,
+      "revenue_on_books_last_year": 3164.44,
+      "revenue_pace_vs_last_year": 1.363
+    },
+    {
+      "stay_month": "2027-08-01",
+      "nights_on_books": 52,
+      "nights_on_books_last_year": 16,
+      "revenue_on_books": 5692.29,
+      "revenue_on_books_last_year": 2558.34,
+      "revenue_pace_vs_last_year": 1.225
+    },
+    {
+      "stay_month": "2027-09-01",
+      "nights_on_books": 36,
+      "nights_on_books_last_year": 8,
+      "revenue_on_books": 2995.74,
+      "revenue_on_books_last_year": 1018.97,
+      "revenue_pace_vs_last_year": 1.94
+    },
+    {
+      "stay_month": "2027-10-01",
+      "nights_on_books": 3,
+      "nights_on_books_last_year": 0,
+      "revenue_on_books": 151.4,
+      "revenue_on_books_last_year": 0.0,
+      "revenue_pace_vs_last_year": null
+    },
+    {
+      "stay_month": "2027-11-01",
+      "nights_on_books": 0,
+      "nights_on_books_last_year": 20,
+      "revenue_on_books": 0.0,
+      "revenue_on_books_last_year": 1731.85,
+      "revenue_pace_vs_last_year": -1.0
+    }
+  ],
+  "cleaning_quality": [
+    {
+      "is_rushed": true,
+      "stays": 6,
+      "avg_cleanliness": 7.75,
+      "avg_overall": 8.3
+    },
+    {
+      "is_rushed": false,
+      "stays": 1048,
+      "avg_cleanliness": 9.22,
+      "avg_overall": 8.91
+    }
+  ],
+  "cleanliness_by_daily_workload": [
+    {
+      "cleanings_that_day": 1,
+      "stays": 58,
+      "avg_cleanliness": 9.46
+    },
+    {
+      "cleanings_that_day": 2,
+      "stays": 131,
+      "avg_cleanliness": 9.25
+    },
+    {
+      "cleanings_that_day": 3,
+      "stays": 170,
+      "avg_cleanliness": 9.2
+    },
+    {
+      "cleanings_that_day": 4,
+      "stays": 203,
+      "avg_cleanliness": 9.22
+    },
+    {
+      "cleanings_that_day": 5,
+      "stays": 165,
+      "avg_cleanliness": 9.2
+    },
+    {
+      "cleanings_that_day": 6,
+      "stays": 128,
+      "avg_cleanliness": 9.24
+    },
+    {
+      "cleanings_that_day": 7,
+      "stays": 80,
+      "avg_cleanliness": 9.22
+    },
+    {
+      "cleanings_that_day": 8,
+      "stays": 70,
+      "avg_cleanliness": 9.15
+    },
+    {
+      "cleanings_that_day": 9,
+      "stays": 43,
+      "avg_cleanliness": 9.1
+    },
+    {
+      "cleanings_that_day": 10,
+      "stays": 6,
+      "avg_cleanliness": 7.75
+    }
+  ],
+  "extra_cleaning_attach": [
+    {
+      "stay_length": "1-3",
+      "stays": 671,
+      "stays_with_extra_cleaning": 12,
+      "attach_rate": 0.01788375558867362,
+      "extra_cleaning_revenue": 300.0
+    },
+    {
+      "stay_length": "4-6",
+      "stays": 1113,
+      "stays_with_extra_cleaning": 58,
+      "attach_rate": 0.05211141060197664,
+      "extra_cleaning_revenue": 1450.0
+    },
+    {
+      "stay_length": "7-9",
+      "stays": 573,
+      "stays_with_extra_cleaning": 52,
+      "attach_rate": 0.09075043630017451,
+      "extra_cleaning_revenue": 1300.0
+    },
+    {
+      "stay_length": "10+",
+      "stays": 149,
+      "stays_with_extra_cleaning": 32,
+      "attach_rate": 0.21476510067114093,
+      "extra_cleaning_revenue": 800.0
+    }
+  ],
+  "orphan_nights_by_year": [
+    {
+      "year": 2024,
+      "gaps": 395,
+      "nights": 519
+    },
+    {
+      "year": 2025,
+      "gaps": 413,
+      "nights": 556
+    },
+    {
+      "year": 2026,
+      "gaps": 503,
+      "nights": 672
+    }
+  ],
+  "top_owners_last_12_months": [
+    {
+      "owner_id": "OWN-004",
+      "units": 3,
+      "company_net_revenue": 9862.19,
+      "share": 0.0892
+    },
+    {
+      "owner_id": "OWN-009",
+      "units": 2,
+      "company_net_revenue": 8781.56,
+      "share": 0.0794
+    },
+    {
+      "owner_id": "OWN-005",
+      "units": 3,
+      "company_net_revenue": 7700.4,
+      "share": 0.0696
+    },
+    {
+      "owner_id": "OWN-001",
+      "units": 7,
+      "company_net_revenue": 6607.26,
+      "share": 0.0598
+    },
+    {
+      "owner_id": "OWN-002",
+      "units": 4,
+      "company_net_revenue": 5710.01,
+      "share": 0.0516
+    },
+    {
+      "owner_id": "OWN-032",
+      "units": 1,
+      "company_net_revenue": 5467.87,
+      "share": 0.0495
+    },
+    {
+      "owner_id": "OWN-029",
+      "units": 1,
+      "company_net_revenue": 4756.47,
+      "share": 0.043
+    },
+    {
+      "owner_id": "OWN-010",
+      "units": 2,
+      "company_net_revenue": 4293.0,
+      "share": 0.0388
+    },
+    {
+      "owner_id": "OWN-007",
+      "units": 2,
+      "company_net_revenue": 4126.46,
+      "share": 0.0373
+    },
+    {
+      "owner_id": "OWN-003",
+      "units": 3,
+      "company_net_revenue": 4011.34,
+      "share": 0.0363
+    }
+  ]
+}
