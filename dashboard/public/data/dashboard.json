@@ -595,16 +595,16 @@
   ],
   "cleaning_quality": [
     {
-      "is_rushed": true,
-      "stays": 6,
-      "avg_cleanliness": 7.75,
-      "avg_overall": 8.3
-    },
-    {
       "is_rushed": false,
       "stays": 1048,
       "avg_cleanliness": 9.22,
       "avg_overall": 8.91
+    },
+    {
+      "is_rushed": true,
+      "stays": 6,
+      "avg_cleanliness": 7.75,
+      "avg_overall": 8.3
     }
   ],
   "cleanliness_by_daily_workload": [
