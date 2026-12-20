@@ -368,7 +368,7 @@
       "channel": "airbnb",
       "booked_nights": 1870,
       "room_revenue": 188837.63,
-      "channel_commission": 28325.56,
+      "channel_commission": 28325.55,
       "company_margin": 20326.33,
       "company_margin_pct": 0.1076
     },
@@ -524,7 +524,7 @@
       "stay_month": "2027-03-01",
       "nights_on_books": 68,
       "nights_on_books_last_year": 72,
-      "revenue_on_books": 3779.94,
+      "revenue_on_books": 3779.93,
       "revenue_on_books_last_year": 6245.96,
       "revenue_pace_vs_last_year": -0.395
     },
